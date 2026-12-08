@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <a href="https://qualitech.al">Website</a> ·
   <a href="mailto:info@qualitech.al">info@qualitech.al</a>
 </p>
 
